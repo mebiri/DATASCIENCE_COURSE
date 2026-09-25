@@ -1,0 +1,22 @@
+Marc Ebiri
+PHYS 5394
+Lab 1
+
+Sampling interval = 0.009 s
+Sampling frequency = 111.1 Hz
+
+For sampling intervals < 0.009 s, only the quadratic chirp (QC) signal changes significantly in shape, with the highest frequency oscillations becoming distinguishable. So, for the QC signal, I used:
+Sampling interval (QC) = 0.002 s
+Sampling frequency (QC): 500.0 Hz 
+
+----------
+Part 2
+----------
+Periodograms are power spectra of the signal; they show the amplitude of the signal at each frequency. Thus, for a signal whose frequency varies continuously over time, like the quadratic chirp signal, the periodogram will have a spread over the signal's frequency range, with a peak near the range of frequencies the signal spends more time within (in this case, smaller frequencies). The linear chirp signal's periodogram has a similar behavior, but much more smoothly and broadly spread out over frequencies because it takes a lot longer for the signal's frequency to increase. 
+
+In contrast, the sinusoidal signal has only 1 fixed frequency and thus its periodogram's power is contained in a single spike at that frequency. Similarly, the sine-Gaussian signal is a single spike, partially spread by the Gaussian's truncating effect, and the AM signal has 2 spikes, with the lower-frequency spike corresponding to the frequency of the amplitude fluctuation. 
+
+The FM signal has many spikes, corresponding to the different total frequencies to which its modulation adjusts the signal. 
+
+For a truncated sinusoid, like the LTC signal, that single peak gets spread out, similar in shape to the absolute value of a sinc(x) function, going out to high frequencies to approximate the truncation effect (produced here by Heaviside functions). 
+
